@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veo 3.1 — AI App Credit Checkout</title>
+
+    <!-- Open Graph / Social Link Preview -->
+    <meta name="description" content="Select your AI app (Gemini, Higgsfield, PixVerse, Google Flow, InVideo AI, and more) and enter your App email to claim Veo 3.1 credits with instant QR checkout.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Veo 3.1 — AI App Credit Checkout">
+    <meta property="og:description" content="Choose your AI app & App email for Veo 3.1 movie credits. Lite 720p & Standard 4K + Audio packages with InstaPay QR, E-Wallets, All PH Banks, and Card.">
+    <meta property="og:image" content="./149807.png">
+    <meta property="og:image:type" content="image/png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Veo 3.1 — AI App Credit Checkout">
+    <meta name="twitter:description" content="Choose your AI app & App email for Veo 3.1 movie credits. Lite 720p & Standard 4K + Audio packages with InstaPay QR, E-Wallets, All PH Banks, and Card.">
+    <meta name="twitter:image" content="./149807.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        veo: {
+                            bg: '#040711',
+                            surface: '#0B1120',
+                            card: '#11192E',
+                            blue: '#1D74F5',
+                            cyan: '#38BDF8',
+                            gold: '#FBBF24',
+                            amber: '#F59E0B'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .veo-glow-blue {
+            box-shadow: 0 0 30px rgba(29, 116, 245, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+        }
+        .veo-glow-gold {
+            box-shadow: 0 0 32px rgba(251, 191, 36, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        }
+        .grid-backdrop {
+            background-image:
+                radial-gradient(circle at 18% 12%, rgba(29, 116, 245, 0.22), transparent 42%),
+                radial-gradient(circle at 85% 18%, rgba(251, 191, 36, 0.14), transparent 40%),
+                linear-gradient(to bottom, #040711, #070D1D);
+        }
+    </style>
+</head>
+<body class="grid-backdrop text-slate-100 font-sans antialiased min-h-screen flex flex-col overflow-x-hidden pb-28 selection:bg-veo-blue selection:text-white">
+
+    <!-- Top Navigation Header -->
+    <header class="bg-[#040711]/90 backdrop-blur-md border-b border-sky-400/15 sticky top-0 z-30 w-full">
+        <div class="max-w-6xl mx-auto px-3.5 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+                <img src="149769.png" alt="Veo 3.1 Logo" class="w-10 h-10 rounded-xl object-cover border border-sky-400/40 shadow-lg shadow-blue-600/30 flex-shrink-0">
+                <div class="min-w-0">
+                    <div class="flex items-center gap-2">
+                        <h1 class="text-base sm:text-xl font-black tracking-tight text-white leading-none truncate">
+                            Veo <span class="text-sky-400">3.1</span>
+                        </h1>
+                        <span class="text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-400/30">
+                            AI App Credits
+                        </span>
+                    </div>
+                    <p class="text-[10px] sm:text-[11px] text-slate-400 font-medium mt-0.5 truncate">Turn Your Vision Into a Finished Movie</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2 flex-shrink-0">
+                <span id="headerAppPill" class="text-[11px] sm:text-xs font-bold text-sky-300 bg-sky-500/15 border border-sky-400/30 px-2.5 py-1 rounded-full truncate max-w-[130px] sm:max-w-[220px]">
+                    App: Gemini
+                </span>
+                <span class="hidden md:inline-flex items-center gap-1.5 text-xs font-semibold text-amber-300 bg-amber-400/10 border border-amber-400/30 px-3 py-1 rounded-full whitespace-nowrap">
+                    <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+                    720p Lite • 4K + Audio Ultra
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN VEO 3.1 STUDIO CHECKOUT VIEW (No Login Gate) -->
+    <main id="portalView" class="flex-grow max-w-6xl w-full mx-auto px-3.5 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6 sm:space-y-8">
+
+        <!-- Cinematic Hero Banner + Promo Visual -->
+        <section class="bg-gradient-to-br from-[#0B1633] via-veo-surface to-[#1B1508] rounded-3xl border border-sky-400/25 shadow-2xl veo-glow-blue overflow-hidden">
+            <div class="p-5 sm:p-8 flex flex-col lg:flex-row items-center justify-between gap-6">
+                <div class="space-y-3 max-w-xl">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="bg-veo-blue text-white font-extrabold text-[10px] sm:text-[11px] uppercase tracking-wider px-2.5 py-1 rounded-md">
+                            Google AI Cinema Engine
+                        </span>
+                        <span class="bg-amber-400 text-slate-950 font-black text-[10px] sm:text-[11px] uppercase tracking-wider px-2.5 py-1 rounded-md">
+                            No Login Needed • Pick Your AI App
+                        </span>
+                    </div>
+                    <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight leading-tight">
+                        Turn Your Vision Into a <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-400">Finished Movie</span>
+                    </h2>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        Select the AI app where you use <strong>Veo 3.1</strong> (such as <strong>Gemini</strong>, <strong>Higgsfield</strong>, <strong>PixVerse</strong>, <strong>Google Flow</strong>, or <strong>InVideo AI</strong>), enter your <strong>App email</strong> to receive your credits, and choose <strong>Lite 720p</strong> or <strong>Standard 4K + Audio</strong>.
+                    </p>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1 text-[11px] font-bold text-slate-200">
+                        <div class="bg-white/5 border border-white/10 rounded-xl px-2.5 py-2 flex items-center gap-1.5">
+                            <span class="text-sky-400">💎</span><span>Stunning Visuals</span>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-xl px-2.5 py-2 flex items-center gap-1.5">
+                            <span class="text-sky-400">🔊</span><span>Crystal Audio</span>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-xl px-2.5 py-2 flex items-center gap-1.5">
+                            <span class="text-amber-300">⚡</span><span>Google AI</span>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-xl px-2.5 py-2 flex items-center gap-1.5">
+                            <span class="text-amber-300">🎬</span><span>4K Upscaling</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full lg:max-w-lg rounded-2xl overflow-hidden border border-amber-400/30 shadow-2xl bg-black">
+                    <img src="149807.png" alt="Veo 3.1 Movie Duration Pricing Chart" class="w-full h-auto object-cover block">
+                </div>
+            </div>
+        </section>
+
+        <!-- Inline Error Alert -->
+        <div id="errorAlert" role="alert" class="hidden bg-red-950/90 border border-red-500 text-red-100 p-3.5 sm:p-4 rounded-xl flex items-start gap-3">
+            <svg class="w-5 h-5 text-red-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <div class="flex-1 min-w-0 text-xs sm:text-sm leading-relaxed">
+                <strong class="font-bold text-white">Action Required:</strong>
+                <span id="errorAlertMessage" class="ml-1">Please fill in all required details.</span>
+            </div>
+            <button type="button" onclick="hideError()" class="text-red-300 hover:text-white font-bold text-sm flex-shrink-0">✕</button>
+        </div>
+
+        <form id="veoOrderForm" novalidate class="space-y-6 sm:space-y-8">
+
+            <!-- STEP 1: Select Quality Tier & Movie Duration -->
+            <section class="bg-veo-surface rounded-2xl border border-sky-400/20 p-4 sm:p-8 shadow-xl min-w-0">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4 mb-5 sm:mb-6">
+                    <div class="flex items-center gap-2.5 sm:gap-3">
+                        <span class="w-7 h-7 rounded-full bg-veo-blue text-white font-extrabold text-sm flex items-center justify-center flex-shrink-0">1</span>
+                        <h3 class="text-base sm:text-lg font-extrabold text-white">Choose Quality Tier &amp; Movie Duration</h3>
+                    </div>
+                    <span class="text-[11px] sm:text-xs text-slate-400">8-second clip credit bundles</span>
+                </div>
+
+                <!-- Quality Tier Selector Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6" role="radiogroup" aria-label="Veo 3.1 Quality Tier">
+                    <!-- Tier 1: Lite 720p -->
+                    <label id="tierLiteCard" class="tier-card cursor-pointer rounded-2xl border-2 border-sky-400 bg-gradient-to-br from-[#0F244A] to-veo-card p-4 sm:p-5 transition-all veo-glow-blue select-none">
+                        <input type="radio" name="qualityTier" value="Lite 720p" checked class="sr-only">
+                        <div class="flex items-start justify-between gap-3">
+                            <div>
+                                <span class="inline-block text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded bg-sky-400 text-slate-950 mb-1.5">
+                                    10 Credits / 8-Sec Clip
+                                </span>
+                                <h4 class="text-lg sm:text-xl font-black text-white">Lite 720p</h4>
+                                <p class="text-xs text-sky-200/90 mt-1">Fast HD rendering ideal for full-length drafts, storyboards, and long-form films.</p>
+                            </div>
+                            <span class="tier-dot w-5 h-5 rounded-full border-2 border-sky-400 flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>
+                            </span>
+                        </div>
+                    </label>
+
+                    <!-- Tier 2: Standard 4K + Audio -->
+                    <label id="tierStandardCard" class="tier-card cursor-pointer rounded-2xl border-2 border-white/10 bg-gradient-to-br from-[#2B2108] to-veo-card p-4 sm:p-5 transition-all hover:border-amber-400/60 select-none">
+                        <input type="radio" name="qualityTier" value="Standard 4K + Audio" class="sr-only">
+                        <div class="flex items-start justify-between gap-3">
+                            <div>
+                                <span class="inline-block text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded bg-amber-400 text-slate-950 mb-1.5">
+                                    👑 150 Credits / 8-Sec Clip
+                                </span>
+                                <h4 class="text-lg sm:text-xl font-black text-white">Standard 4K + Audio</h4>
+                                <p class="text-xs text-amber-200/90 mt-1">100 credits Veo 3.1 Quality + 50 credits 4K upscaling (Ultra) with crystal-clear audio.</p>
+                            </div>
+                            <span class="tier-dot w-5 h-5 rounded-full border-2 border-slate-500 flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="w-2.5 h-2.5 rounded-full bg-amber-400 hidden"></span>
+                            </span>
+                        </div>
+                    </label>
+                </div>
+
+                <!-- Interactive Duration Matrix (Synced with 149807.png) -->
+                <div class="overflow-hidden rounded-2xl border border-white/15 bg-veo-card">
+                    <div class="grid grid-cols-12 bg-[#0E1B36] border-b border-white/15 px-3 sm:px-5 py-3 text-[11px] sm:text-xs font-black uppercase tracking-wider">
+                        <div class="col-span-4 text-slate-200 flex items-center gap-1.5">
+                            <span>🕒</span><span>Movie Duration</span>
+                        </div>
+                        <div class="col-span-4 text-center text-sky-400">Lite 720p</div>
+                        <div class="col-span-4 text-center text-amber-400">Standard 4K + Audio</div>
+                    </div>
+
+                    <div id="durationRowsContainer" class="divide-y divide-white/10" role="radiogroup" aria-label="Movie Duration Package">
+                        <!-- Populated dynamically via JS -->
+                    </div>
+                </div>
+
+                <p class="text-[11px] text-slate-400 mt-3 leading-relaxed">
+                    Estimated credits assume 8-second clips; totals rounded up to whole clips. Standard estimate includes 100 credits for Veo 3.1 Quality plus 50 credits for 4K upscaling; 4K upscaling requires Ultra.
+                </p>
+            </section>
+
+            <!-- STEP 2: AI App Selection & App Email for Credits -->
+            <section class="bg-veo-surface rounded-2xl border border-sky-400/20 p-4 sm:p-8 shadow-xl min-w-0 space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4">
+                    <div class="flex items-center gap-2.5 sm:gap-3">
+                        <span class="w-7 h-7 rounded-full bg-veo-blue text-white font-extrabold text-sm flex items-center justify-center flex-shrink-0">2</span>
+                        <h3 class="text-base sm:text-lg font-extrabold text-white">Select AI App &amp; Enter Your App Email for Credits</h3>
+                    </div>
+                    <span class="text-[11px] sm:text-xs text-sky-300 font-semibold">Credits delivered to your selected App email</span>
+                </div>
+
+                <!-- AI App Selector Grid (Higgsfield, PixVerse, Gemini, etc.) -->
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2.5">
+                        Choose AI App Where Veo Is Available <span class="text-amber-400">*</span>
+                    </label>
+                    <div id="aiAppGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3" role="radiogroup" aria-label="AI Apps Supporting Veo">
+                        <!-- Populated via JS -->
+                    </div>
+
+                    <!-- Custom / Other AI App input (shown when "Other AI App" is picked) -->
+                    <div id="customAppWrap" class="hidden mt-3">
+                        <label for="customAppName" class="block text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">
+                            Specify Other AI App Name <span class="text-amber-400">*</span>
+                        </label>
+                        <input type="text" id="customAppName" placeholder="e.g., Runway, Kling Studio, Luma, Hailuo, ComfyUI..."
+                            class="w-full min-w-0 px-3.5 sm:px-4 py-3 rounded-xl bg-veo-card border border-amber-400/40 text-white placeholder-slate-500 focus:border-amber-400 focus:ring-2 focus:ring-amber-400/25 outline-none text-sm">
+                    </div>
+                </div>
+
+                <!-- App Email & Contact Details -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 pt-1">
+                    <div class="min-w-0">
+                        <label id="appEmailLabel" for="appAccountEmail" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                            Gemini App Email (For Credits) <span class="text-amber-400">*</span>
+                        </label>
+                        <input type="email" id="appAccountEmail" placeholder="your-app-account@email.com" required
+                            class="w-full min-w-0 px-3.5 sm:px-4 py-3 rounded-xl bg-veo-card border border-sky-400/30 text-white placeholder-slate-500 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/30 outline-none text-sm">
+                        <p id="appEmailHint" class="text-[11px] text-slate-400 mt-1">
+                            Enter the exact email tied to your Gemini account to receive your credits.
+                        </p>
+                    </div>
+
+                    <div class="min-w-0">
+                        <label for="subscriberName" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                            Full Name / Creator Tag <span class="text-amber-400">*</span>
+                        </label>
+                        <input type="text" id="subscriberName" placeholder="e.g., Juan Dela Cruz" required
+                            class="w-full min-w-0 px-3.5 sm:px-4 py-3 rounded-xl bg-veo-card border border-white/15 text-white placeholder-slate-500 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/30 outline-none text-sm">
+                    </div>
+
+                    <div class="min-w-0">
+                        <label for="subscriberMobile" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                            Mobile Number <span class="text-amber-400">*</span>
+                        </label>
+                        <input type="tel" id="subscriberMobile" placeholder="09XX XXX XXXX" required
+                            class="w-full min-w-0 px-3.5 sm:px-4 py-3 rounded-xl bg-veo-card border border-white/15 text-white placeholder-slate-500 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/30 outline-none text-sm">
+                    </div>
+                </div>
+            </section>
+
+            <!-- STEP 3: Payment Options (Same 4 Payment Methods as Netflix Portal) -->
+            <section class="bg-veo-surface rounded-2xl border border-sky-400/20 p-4 sm:p-8 shadow-xl min-w-0">
+                <div class="flex items-center gap-2.5 sm:gap-3 border-b border-white/10 pb-4 mb-5 sm:mb-6">
+                    <span class="w-7 h-7 rounded-full bg-veo-blue text-white font-extrabold text-sm flex items-center justify-center flex-shrink-0">3</span>
+                    <h3 class="text-base sm:text-lg font-extrabold text-white">Payment Method</h3>
+                </div>
+
+                <!-- 4 Payment Option Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-3.5" role="radiogroup" aria-label="Payment Method">
+
+                    <label class="pay-method-card cursor-pointer p-3.5 sm:p-4 rounded-xl border-2 border-white/10 bg-veo-card flex items-center justify-between gap-2 transition-all hover:border-sky-400/60 select-none min-w-0">
+                        <input type="radio" name="paymentMethod" value="InstaPay QR" class="sr-only">
+                        <div class="min-w-0">
+                            <span class="block text-sm font-extrabold text-white truncate">1. InstaPay QR</span>
+                            <span class="block text-[11px] text-slate-400 truncate">Universal QR Ph Scan</span>
+                        </div>
+                        <span class="method-dot w-4 h-4 rounded-full border-2 border-slate-500 flex items-center justify-center flex-shrink-0">
+                            <span class="w-2 h-2 rounded-full bg-sky-400 hidden"></span>
+                        </span>
+                    </label>
+
+                    <label class="pay-method-card cursor-pointer p-3.5 sm:p-4 rounded-xl border-2 border-white/10 bg-veo-card flex items-center justify-between gap-2 transition-all hover:border-sky-400/60 select-none min-w-0">
+                        <input type="radio" name="paymentMethod" value="E-Wallets (GCash / Maya / PalawanPay)" class="sr-only">
+                        <div class="min-w-0">
+                            <span class="block text-sm font-extrabold text-white truncate">2. E-Wallets</span>
+                            <span class="block text-[11px] text-slate-400 truncate">GCash, Maya, PalawanPay</span>
+                        </div>
+                        <span class="method-dot w-4 h-4 rounded-full border-2 border-slate-500 flex items-center justify-center flex-shrink-0">
+                            <span class="w-2 h-2 rounded-full bg-sky-400 hidden"></span>
+                        </span>
+                    </label>
+
+                    <label class="pay-method-card cursor-pointer p-3.5 sm:p-4 rounded-xl border-2 border-white/10 bg-veo-card flex items-center justify-between gap-2 transition-all hover:border-sky-400/60 select-none min-w-0">
+                        <input type="radio" name="paymentMethod" value="All Banks (InstaPay)" class="sr-only">
+                        <div class="min-w-0">
+                            <span class="block text-sm font-extrabold text-white truncate">3. All Banks</span>
+                            <span class="block text-[11px] text-slate-400 truncate">BDO, BPI, UnionBank, LandBank</span>
+                        </div>
+                        <span class="method-dot w-4 h-4 rounded-full border-2 border-slate-500 flex items-center justify-center flex-shrink-0">
+                            <span class="w-2 h-2 rounded-full bg-sky-400 hidden"></span>
+                        </span>
+                    </label>
+
+                    <label class="pay-method-card cursor-pointer p-3.5 sm:p-4 rounded-xl border-2 border-white/10 bg-veo-card flex items-center justify-between gap-2 transition-all hover:border-sky-400/60 select-none min-w-0">
+                        <input type="radio" name="paymentMethod" value="Credit / Debit Card" class="sr-only">
+                        <div class="min-w-0">
+                            <span class="block text-sm font-extrabold text-white truncate">4. Credit / Debit</span>
+                            <span class="block text-[11px] text-slate-400 truncate">Visa, Mastercard, JCB</span>
+                        </div>
+                        <span class="method-dot w-4 h-4 rounded-full border-2 border-slate-500 flex items-center justify-center flex-shrink-0">
+                            <span class="w-2 h-2 rounded-full bg-sky-400 hidden"></span>
+                        </span>
+                    </label>
+
+                </div>
+
+                <p id="paymentPromptHint" class="mt-4 text-xs sm:text-sm text-sky-300 bg-sky-500/10 border border-sky-400/25 rounded-xl px-4 py-3">
+                    Tap any payment option above (<strong>1. InstaPay QR</strong>, <strong>2. E-Wallets</strong>, <strong>3. All Banks</strong>, or <strong>4. Credit / Debit</strong>) to display the QR code or card form.
+                </p>
+
+                <!-- QR Payment Panel (Hidden until a QR payment method is selected) -->
+                <div id="qrPaymentPanel" class="hidden mt-5 sm:mt-6 bg-veo-card rounded-2xl border border-white/10 p-4 sm:p-6">
+                    <div class="flex flex-col md:flex-row items-center md:items-start gap-5 sm:gap-6">
+
+                        <!-- Left: InstaPay QR Image (149809.jpg) & 5-Min Timer -->
+                        <div class="w-full max-w-[260px] mx-auto md:mx-0 flex-shrink-0 space-y-3">
+                            <div class="bg-white p-3.5 sm:p-4 rounded-2xl shadow-lg text-center">
+                                <p class="text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-slate-900 mb-2">
+                                    INSTAPAY • E-WALLETS • ALL BANKS
+                                </p>
+                                <img id="instapayQrImg" src="149809.jpg" alt="InstaPay QR for E-Wallets and All Banks"
+                                    class="w-full max-w-full h-auto rounded-lg object-contain mx-auto block">
+                                <button type="button" onclick="downloadQrImage()"
+                                    class="mt-3 w-full py-2 px-3 bg-slate-900 hover:bg-black text-white text-xs font-bold rounded-xl transition flex items-center justify-center gap-1.5">
+                                    <span>⬇ Save QR Image</span>
+                                </button>
+                            </div>
+
+                            <div class="bg-veo-bg/90 border border-sky-400/40 rounded-xl p-3 text-center">
+                                <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold">Scan Session Timer</span>
+                                <span id="qrTimerDisplay" class="text-xl font-black font-mono text-amber-300">05:00</span>
+                            </div>
+                        </div>
+
+                        <!-- Right: Supported Channels & Order Summary -->
+                        <div class="flex-1 w-full min-w-0 space-y-4">
+                            <div>
+                                <div class="flex flex-wrap gap-1.5 mb-2">
+                                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-500/20 text-blue-300 border border-blue-400/30">GCash</span>
+                                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">Maya</span>
+                                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/20 text-amber-300 border border-amber-400/30">PalawanPay</span>
+                                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-sky-500/20 text-sky-300 border border-sky-400/30">BDO • BPI • UnionBank • All Banks</span>
+                                </div>
+                                <h4 id="activeChannelTitle" class="text-base sm:text-lg font-extrabold text-white">Pay via InstaPay QR</h4>
+                                <p class="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">
+                                    Open any E-Wallet or Philippine Banking App, tap <strong>Scan QR</strong>, and pay the exact Veo 3.1 package total below.
+                                </p>
+                            </div>
+
+                            <!-- Live Order Summary Box -->
+                            <div class="bg-veo-bg/80 rounded-xl p-3.5 sm:p-4 border border-white/10 space-y-2 text-xs sm:text-sm">
+                                <div class="flex items-start justify-between gap-3">
+                                    <span class="text-slate-400 flex-shrink-0">Selected AI App:</span>
+                                    <span id="summaryApp" class="font-bold text-sky-300 text-right">Gemini</span>
+                                </div>
+                                <div class="flex items-start justify-between gap-3">
+                                    <span class="text-slate-400 flex-shrink-0">Selected Package:</span>
+                                    <span id="summaryPlan" class="font-bold text-white text-right">10 Minutes — Lite 720p</span>
+                                </div>
+                                <div class="flex items-start justify-between gap-3">
+                                    <span class="text-slate-400 flex-shrink-0">Included Credits:</span>
+                                    <span id="summaryCredits" class="font-bold text-emerald-300 text-right">750 credits</span>
+                                </div>
+                                <div class="flex items-start justify-between gap-3">
+                                    <span class="text-slate-400 flex-shrink-0">Payment Method:</span>
+                                    <span id="summaryMethod" class="font-semibold text-amber-300 text-right">Select a payment option</span>
+                                </div>
+                                <div class="flex items-center justify-between gap-3 pt-2 border-t border-white/10 text-sm sm:text-base">
+                                    <span class="font-bold text-slate-200">Total Due Today:</span>
+                                    <span id="summaryTotal" class="font-black text-amber-400 text-base sm:text-lg">₱1,914.00</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Card Payment Panel (Frontend demo state only, no network transmission) -->
+                <div id="cardPaymentPanel" class="hidden mt-5 sm:mt-6 bg-veo-card rounded-2xl border border-white/10 p-4 sm:p-6">
+                    <h4 class="text-base font-extrabold text-white mb-4">Credit / Debit Card Details</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="sm:col-span-2 min-w-0">
+                            <label for="cardHolder" class="block text-xs font-bold uppercase text-slate-400 mb-1">Cardholder Name</label>
+                            <input type="text" id="cardHolder" placeholder="Name on card" autocomplete="off"
+                                class="w-full min-w-0 px-3.5 sm:px-4 py-2.5 rounded-xl bg-veo-bg border border-white/15 text-white text-sm outline-none focus:border-sky-400">
+                        </div>
+                        <div class="sm:col-span-2 min-w-0">
+                            <label for="cardNumber" class="block text-xs font-bold uppercase text-slate-400 mb-1">Card Number</label>
+                            <input type="text" id="cardNumber" maxlength="19" inputmode="numeric" placeholder="0000 0000 0000 0000" autocomplete="off"
+                                class="w-full min-w-0 px-3.5 sm:px-4 py-2.5 rounded-xl bg-veo-bg border border-white/15 text-white font-mono text-sm outline-none focus:border-sky-400">
+                        </div>
+                        <div class="min-w-0">
+                            <label for="cardExpiry" class="block text-xs font-bold uppercase text-slate-400 mb-1">Expiry (MM/YY)</label>
+                            <input type="text" id="cardExpiry" maxlength="5" inputmode="numeric" placeholder="MM/YY" autocomplete="off"
+                                class="w-full min-w-0 px-3.5 sm:px-4 py-2.5 rounded-xl bg-veo-bg border border-white/15 text-white font-mono text-sm outline-none focus:border-sky-400">
+                        </div>
+                        <div class="min-w-0">
+                            <label for="cardCvv" class="block text-xs font-bold uppercase text-slate-400 mb-1">CVV</label>
+                            <input type="text" id="cardCvv" maxlength="4" inputmode="numeric" placeholder="123" autocomplete="off"
+                                class="w-full min-w-0 px-3.5 sm:px-4 py-2.5 rounded-xl bg-veo-bg border border-white/15 text-white font-mono text-sm outline-none focus:border-sky-400">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Checkout Submit Bar -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 bg-veo-surface p-4 sm:p-5 rounded-2xl border border-amber-400/30 veo-glow-gold">
+                <div class="text-center sm:text-left min-w-0">
+                    <span id="footerPackageLabel" class="block text-xs text-slate-300 font-semibold">Gemini • 10 Minutes • Lite 720p (750 credits)</span>
+                    <span id="footerTotalDisplay" class="text-xl sm:text-2xl font-black text-white">₱1,914.00</span>
+                </div>
+                <button type="submit"
+                    class="w-full sm:w-auto px-7 sm:px-9 py-3.5 sm:py-4 bg-gradient-to-r from-amber-400 to-yellow-300 hover:from-amber-300 hover:to-yellow-200 active:scale-[0.99] text-slate-950 font-black rounded-xl shadow-lg shadow-amber-500/30 transition-all flex items-center justify-center gap-2 text-sm sm:text-base whitespace-nowrap">
+                    <span>▶ GET CREDITS &amp; COMPLETE PAYMENT</span>
+                </button>
+            </div>
+
+        </form>
+    </main>
+
+    <!-- Floating 24/7 CSR Support Widget -->
+    <div id="floatingCsrWrap" class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 flex flex-col items-end space-y-2.5 max-w-[calc(100vw-2rem)]">
+        <div id="csrChatMenu" class="hidden w-72 sm:w-80 max-w-[calc(100vw-2rem)] bg-veo-surface rounded-2xl shadow-2xl border border-sky-400 overflow-hidden">
+            <div class="bg-gradient-to-r from-veo-blue to-blue-900 text-white px-4 py-3 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5 min-w-0">
+                    <div class="w-8 h-8 rounded-full bg-black/40 flex items-center justify-center font-black text-xs border border-white/30 flex-shrink-0">
+                        CSR
+                    </div>
+                    <div class="min-w-0">
+                        <span class="block text-xs font-extrabold truncate">24/7 Veo 3.1 CSR Support</span>
+                        <span class="block text-[11px] text-emerald-300 font-medium truncate">● Online • App Credit &amp; QR Help</span>
+                    </div>
+                </div>
+                <button type="button" onclick="toggleCsr(false)" class="text-white/80 hover:text-white font-bold text-sm flex-shrink-0">✕</button>
+            </div>
+            <div class="p-4 space-y-2.5 text-xs text-slate-300 leading-relaxed">
+                <p>Need help matching credits to your <strong>Gemini</strong>, <strong>Higgsfield</strong>, or <strong>PixVerse</strong> email or verifying your InstaPay QR payment?</p>
+                <a id="floatingCsrChatLink" href="https://support-desk-live.pages.dev/" target="_blank" rel="noopener noreferrer"
+                    class="w-full py-2.5 px-3 bg-veo-blue hover:bg-blue-500 text-white font-bold rounded-xl flex items-center justify-center gap-2 transition">
+                    <span>💬 Chat with CSR Now</span>
+                </a>
+                <a href="tel:0280000000"
+                    class="w-full py-2 px-3 bg-white/10 hover:bg-white/20 text-white font-bold rounded-xl flex items-center justify-center gap-1.5 transition">
+                    <span>📞 Call Support Desk</span>
+                </a>
+            </div>
+        </div>
+
+        <button type="button" onclick="toggleCsr()" aria-label="Open Floating CSR Support"
+            class="flex items-center gap-2 bg-gradient-to-r from-veo-blue to-blue-700 hover:from-blue-500 hover:to-blue-600 text-white px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-full shadow-2xl shadow-blue-600/40 border border-sky-300/30 transition-transform hover:scale-105 active:scale-95 whitespace-nowrap">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-300 animate-ping flex-shrink-0"></span>
+            <span class="text-xs font-extrabold tracking-wide">CSR Support 24/7</span>
+        </button>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmationModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-3.5 sm:p-4 overflow-y-auto">
+        <div class="bg-veo-surface border border-sky-400/25 rounded-2xl max-w-md w-full p-5 sm:p-6 shadow-2xl text-center space-y-4 my-auto">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-amber-400/20 border border-amber-400 text-amber-300 flex items-center justify-center mx-auto text-xl sm:text-2xl font-black">
+                ⏳
+            </div>
+            <div>
+                <h3 id="processingPopupTitle" class="text-base sm:text-xl font-black text-white">
+                    Payment processing wait for a while.
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">
+                    Your Veo 3.1 credit request for your selected AI app has been recorded. Keep your reference ID handy.
+                </p>
+            </div>
+
+            <div id="modalReceiptDetails" class="bg-veo-bg/90 rounded-xl p-3.5 sm:p-4 border border-white/10 text-left text-xs sm:text-sm space-y-2">
+                <div class="flex justify-between gap-3">
+                    <span class="text-slate-400 flex-shrink-0">Reference ID:</span>
+                    <span id="modalRef" class="font-mono font-bold text-amber-300 text-right">VEO-000000</span>
+                </div>
+                <div class="flex justify-between gap-3">
+                    <span class="text-slate-400 flex-shrink-0">AI App:</span>
+                    <span id="modalApp" class="font-bold text-sky-300 text-right"></span>
+                </div>
+                <div class="flex justify-between gap-3">
+                    <span class="text-slate-400 flex-shrink-0">App Email:</span>
+                    <span id="modalAppEmail" class="font-semibold text-emerald-300 text-right break-all"></span>
+                </div>
+                <div class="flex justify-between gap-3">
+                    <span class="text-slate-400 flex-shrink-0">Creator:</span>
+                    <span id="modalName" class="font-semibold text-white text-right break-all"></span>
+                </div>
+                <div class="flex justify-between gap-3">
+                    <span class="text-slate-400 flex-shrink-0">Mobile:</span>
+                    <span id="modalMobile" class="font-semibold text-white text-right"></span>
+                </div>
+                <div class="flex justify-between gap-3">
+                    <span class="text-slate-400 flex-shrink-0">Movie Package:</span>
+                    <span id="modalPlan" class="font-bold text-white text-right"></span>
+                </div>
+                <div class="flex justify-between gap-3">
+                    <span class="text-slate-400 flex-shrink-0">Credits:</span>
+                    <span id="modalCredits" class="font-bold text-sky-300 text-right"></span>
+                </div>
+                <div class="flex justify-between gap-3">
+                    <span class="text-slate-400 flex-shrink-0">Channel:</span>
+                    <span id="modalMethod" class="font-semibold text-slate-200 text-right"></span>
+                </div>
+                <div id="modalCardHolderRow" class="hidden justify-between gap-3">
+                    <span class="text-slate-400 flex-shrink-0">Cardholder:</span>
+                    <span id="modalCardHolder" class="font-semibold text-white text-right break-all"></span>
+                </div>
+                <div id="modalCardNumberRow" class="hidden justify-between gap-3">
+                    <span class="text-slate-400 flex-shrink-0">Card Number:</span>
+                    <span id="modalCardNumber" class="font-mono font-semibold text-amber-200 text-right"></span>
+                </div>
+                <div id="modalCardExpiryRow" class="hidden justify-between gap-3">
+                    <span class="text-slate-400 flex-shrink-0">Expiry (MM/YY):</span>
+                    <span id="modalCardExpiry" class="font-mono font-semibold text-amber-200 text-right"></span>
+                </div>
+                <div class="flex justify-between gap-3 pt-2 border-t border-white/10">
+                    <span class="text-slate-300 font-bold">Amount Due:</span>
+                    <span id="modalAmount" class="font-black text-amber-400 text-base"></span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <button type="button" onclick="downloadReceipt()"
+                    class="w-full py-3 px-4 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-extrabold rounded-xl transition text-xs sm:text-sm">
+                    ⬇ Download Receipt
+                </button>
+                <button type="button" onclick="sendReceiptToCsr()"
+                    class="w-full py-3 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold rounded-xl transition text-xs sm:text-sm">
+                    💬 Send Receipt to CSR
+                </button>
+            </div>
+
+            <button type="button" onclick="closeModal()"
+                class="w-full py-3 bg-veo-blue hover:bg-blue-500 text-white font-extrabold rounded-xl transition text-sm">
+                Done
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // AI Apps where Veo is available
+        const VEO_AI_APPS = [
+            { id: 'gemini', name: 'Gemini', badge: 'Google AI', note: 'Gemini app & Google AI plans' },
+            { id: 'higgsfield', name: 'Higgsfield', badge: 'Cinema AI', note: 'Higgsfield AI video studio' },
+            { id: 'pixverse', name: 'PixVerse', badge: 'Video AI', note: 'PixVerse AI creative platform' },
+            { id: 'google-flow', name: 'Google Flow', badge: 'Veo Studio', note: 'Google Flow & creative tools' },
+            { id: 'google-vids', name: 'Google Vids', badge: 'Workspace', note: 'Google Vids video creation' },
+            { id: 'ai-studio', name: 'Google AI Studio', badge: 'Developer', note: 'AI Studio & Gemini API' },
+            { id: 'invideo', name: 'InVideo AI', badge: 'Video Editor', note: 'InVideo AI prompt & edit workflow' },
+            { id: 'other', name: 'Other AI App', badge: 'Custom', note: 'Enter another Veo-supported app' }
+        ];
+
+        // Pricing & credits table matching 149807.png
+        const VEO_PACKAGES = [
+            {
+                id: '10m',
+                duration: '10 Minutes',
+                litePrice: 1914,
+                liteCredits: '750 credits',
+                stdPrice: 22965,
+                stdCredits: '11,250 credits'
+            },
+            {
+                id: '30m',
+                duration: '30 Minutes',
+                litePrice: 5741,
+                liteCredits: '2,250 credits',
+                stdPrice: 68895,
+                stdCredits: '33,750 credits'
+            },
+            {
+                id: '60m',
+                duration: '60 Minutes',
+                litePrice: 11483,
+                liteCredits: '4,500 credits',
+                stdPrice: 137430,
+                stdCredits: '67,500 credits'
+            },
+            {
+                id: '90m',
+                duration: '90 Minutes',
+                litePrice: 17224,
+                liteCredits: '6,750 credits',
+                stdPrice: 206686,
+                stdCredits: '101,250 credits'
+            },
+            {
+                id: '120m',
+                duration: '120 Minutes',
+                litePrice: 22965,
+                liteCredits: '9,000 credits',
+                stdPrice: 275580,
+                stdCredits: '135,000 credits'
+            }
+        ];
+
+        const aiAppGrid = document.getElementById('aiAppGrid');
+        const customAppWrap = document.getElementById('customAppWrap');
+        const customAppNameInput = document.getElementById('customAppName');
+        const appEmailLabel = document.getElementById('appEmailLabel');
+        const appEmailHint = document.getElementById('appEmailHint');
+        const headerAppPill = document.getElementById('headerAppPill');
+
+        const tierRadios = document.querySelectorAll('input[name="qualityTier"]');
+        const tierLiteCard = document.getElementById('tierLiteCard');
+        const tierStandardCard = document.getElementById('tierStandardCard');
+        const durationRowsContainer = document.getElementById('durationRowsContainer');
+
+        const methodRadios = document.querySelectorAll('input[name="paymentMethod"]');
+        const methodCards = document.querySelectorAll('.pay-method-card');
+        const qrPanel = document.getElementById('qrPaymentPanel');
+        const cardPanel = document.getElementById('cardPaymentPanel');
+        const errorAlert = document.getElementById('errorAlert');
+        const errorAlertMessage = document.getElementById('errorAlertMessage');
+
+        let selectedAppId = 'gemini';
+        let selectedDurationId = '10m';
+        let latestReceiptData = null;
+
+        function getSelectedAppName() {
+            const appObj = VEO_AI_APPS.find(a => a.id === selectedAppId) || VEO_AI_APPS[0];
+            if (appObj.id === 'other') {
+                const custom = customAppNameInput.value.trim();
+                return custom || 'Other AI App';
+            }
+            return appObj.name;
+        }
+
+        function renderAiApps() {
+            aiAppGrid.innerHTML = VEO_AI_APPS.map(app => {
+                const active = app.id === selectedAppId;
+                return `
+                    <label onclick="selectAiApp('${app.id}')" class="cursor-pointer rounded-xl border-2 p-3 transition-all select-none flex flex-col justify-between gap-1.5 min-w-0 ${
+                        active
+                            ? 'border-sky-400 bg-[#0F244A] shadow-md shadow-blue-600/20'
+                            : 'border-white/10 bg-veo-card hover:border-sky-400/50'
+                    }">
+                        <input type="radio" name="aiApp" value="${app.id}" ${active ? 'checked' : ''} class="sr-only">
+                        <div class="flex items-center justify-between gap-1.5">
+                            <span class="text-xs sm:text-sm font-extrabold text-white truncate">${app.name}</span>
+                            <span class="w-4 h-4 rounded-full border-2 flex items-center justify-center flex-shrink-0 ${
+                                active ? 'border-sky-400' : 'border-slate-500'
+                            }">
+                                ${active ? '<span class="w-2 h-2 rounded-full bg-sky-400"></span>' : ''}
+                            </span>
+                        </div>
+                        <div class="flex items-center justify-between gap-1">
+                            <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-white/10 text-sky-300 truncate">${app.badge}</span>
+                        </div>
+                        <span class="text-[10px] text-slate-400 line-clamp-1">${app.note}</span>
+                    </label>
+                `;
+            }).join('');
+
+            const isOther = selectedAppId === 'other';
+            customAppWrap.classList.toggle('hidden', !isOther);
+
+            const displayApp = getSelectedAppName();
+            appEmailLabel.innerHTML = `${displayApp} App Email (For Credits) <span class="text-amber-400">*</span>`;
+            appEmailHint.textContent = `Enter the email associated with your ${displayApp} account to receive your Veo 3.1 credits.`;
+            headerAppPill.textContent = `App: ${displayApp}`;
+            document.getElementById('summaryApp').textContent = displayApp;
+            updateOrderSummary();
+        }
+
+        function selectAiApp(id) {
+            selectedAppId = id;
+            renderAiApps();
+        }
+
+        customAppNameInput.addEventListener('input', () => {
+            if (selectedAppId === 'other') {
+                const displayApp = getSelectedAppName();
+                appEmailLabel.innerHTML = `${displayApp} App Email (For Credits) <span class="text-amber-400">*</span>`;
+                appEmailHint.textContent = `Enter the email associated with your ${displayApp} account to receive your Veo 3.1 credits.`;
+                headerAppPill.textContent = `App: ${displayApp}`;
+                document.getElementById('summaryApp').textContent = displayApp;
+                updateOrderSummary();
+            }
+        });
+
+        function formatPHP(amount) {
+            return '₱' + amount.toLocaleString('en-PH', {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            });
+        }
+
+        function formatWholePHP(amount) {
+            return '₱' + amount.toLocaleString('en-PH');
+        }
+
+        function renderDurationRows() {
+            const activeTier = document.querySelector('input[name="qualityTier"]:checked')?.value || 'Lite 720p';
+            const isStandard = activeTier === 'Standard 4K + Audio';
+
+            durationRowsContainer.innerHTML = VEO_PACKAGES.map(pkg => {
+                const isSelected = pkg.id === selectedDurationId;
+                const rowHighlight = isSelected
+                    ? (isStandard ? 'bg-amber-400/15' : 'bg-sky-500/15')
+                    : 'hover:bg-white/5';
+
+                const liteHighlight = isSelected && !isStandard
+                    ? 'bg-sky-500/25 ring-1 ring-sky-400 rounded-xl py-1.5 px-1'
+                    : 'py-1.5 px-1';
+
+                const stdHighlight = isSelected && isStandard
+                    ? 'bg-amber-400/25 ring-1 ring-amber-400 rounded-xl py-1.5 px-1'
+                    : 'py-1.5 px-1';
+
+                return `
+                    <label onclick="selectDuration('${pkg.id}')" class="cursor-pointer grid grid-cols-12 items-center px-3 sm:px-5 py-3 transition-colors select-none ${rowHighlight}">
+                        <input type="radio" name="movieDuration" value="${pkg.id}" ${isSelected ? 'checked' : ''} class="sr-only">
+                        <div class="col-span-4 flex items-center gap-2 min-w-0">
+                            <span class="w-4 h-4 rounded-full border-2 flex items-center justify-center flex-shrink-0 ${isSelected ? (isStandard ? 'border-amber-400' : 'border-sky-400') : 'border-slate-500'}">
+                                ${isSelected ? `<span class="w-2 h-2 rounded-full ${isStandard ? 'bg-amber-400' : 'bg-sky-400'}"></span>` : ''}
+                            </span>
+                            <span class="text-xs sm:text-sm font-extrabold text-white truncate">${pkg.duration}</span>
+                        </div>
+                        <div class="col-span-4 text-center ${liteHighlight}">
+                            <div class="text-xs sm:text-sm font-black text-white">${formatWholePHP(pkg.litePrice)}</div>
+                            <div class="text-[10px] sm:text-xs font-semibold text-sky-300">${pkg.liteCredits}</div>
+                        </div>
+                        <div class="col-span-4 text-center ${stdHighlight}">
+                            <div class="text-xs sm:text-sm font-black text-amber-300">${formatWholePHP(pkg.stdPrice)}</div>
+                            <div class="text-[10px] sm:text-xs font-semibold text-amber-200/90">${pkg.stdCredits}</div>
+                        </div>
+                    </label>
+                `;
+            }).join('');
+
+            updateOrderSummary();
+        }
+
+        function selectDuration(id) {
+            selectedDurationId = id;
+            renderDurationRows();
+        }
+
+        function getActivePackageDetails() {
+            const activeTier = document.querySelector('input[name="qualityTier"]:checked')?.value || 'Lite 720p';
+            const pkg = VEO_PACKAGES.find(p => p.id === selectedDurationId) || VEO_PACKAGES[0];
+            const isStandard = activeTier === 'Standard 4K + Audio';
+            return {
+                tier: activeTier,
+                duration: pkg.duration,
+                price: isStandard ? pkg.stdPrice : pkg.litePrice,
+                credits: isStandard ? pkg.stdCredits : pkg.liteCredits
+            };
+        }
+
+        function updateOrderSummary() {
+            const details = getActivePackageDetails();
+            const appName = getSelectedAppName();
+            const formattedTotal = formatPHP(details.price);
+            document.getElementById('summaryApp').textContent = appName;
+            document.getElementById('summaryPlan').textContent = `${details.duration} — ${details.tier}`;
+            document.getElementById('summaryCredits').textContent = details.credits;
+            document.getElementById('summaryTotal').textContent = formattedTotal;
+            document.getElementById('footerPackageLabel').textContent = `${appName} • ${details.duration} • ${details.tier} (${details.credits})`;
+            document.getElementById('footerTotalDisplay').textContent = formattedTotal;
+        }
+
+        function updateTierSelection() {
+            const activeTier = document.querySelector('input[name="qualityTier"]:checked')?.value || 'Lite 720p';
+            const liteDot = tierLiteCard.querySelector('.tier-dot');
+            const liteInner = liteDot.querySelector('span');
+            const stdDot = tierStandardCard.querySelector('.tier-dot');
+            const stdInner = stdDot.querySelector('span');
+
+            if (activeTier === 'Lite 720p') {
+                tierLiteCard.classList.remove('border-white/10');
+                tierLiteCard.classList.add('border-sky-400', 'veo-glow-blue');
+                liteDot.classList.remove('border-slate-500');
+                liteDot.classList.add('border-sky-400');
+                liteInner.classList.remove('hidden');
+
+                tierStandardCard.classList.add('border-white/10');
+                tierStandardCard.classList.remove('border-amber-400', 'veo-glow-gold');
+                stdDot.classList.add('border-slate-500');
+                stdDot.classList.remove('border-amber-400');
+                stdInner.classList.add('hidden');
+            } else {
+                tierStandardCard.classList.remove('border-white/10');
+                tierStandardCard.classList.add('border-amber-400', 'veo-glow-gold');
+                stdDot.classList.remove('border-slate-500');
+                stdDot.classList.add('border-amber-400');
+                stdInner.classList.remove('hidden');
+
+                tierLiteCard.classList.add('border-white/10');
+                tierLiteCard.classList.remove('border-sky-400', 'veo-glow-blue');
+                liteDot.classList.add('border-slate-500');
+                liteDot.classList.remove('border-sky-400');
+                liteInner.classList.add('hidden');
+            }
+
+            renderDurationRows();
+        }
+
+        tierRadios.forEach(r => r.addEventListener('change', updateTierSelection));
+
+        let timerSec = 300;
+        setInterval(() => {
+            if (timerSec <= 0) timerSec = 300;
+            timerSec--;
+            const m = String(Math.floor(timerSec / 60)).padStart(2, '0');
+            const s = String(timerSec % 60).padStart(2, '0');
+            document.getElementById('qrTimerDisplay').textContent = `${m}:${s}`;
+        }, 1000);
+
+        function updateMethodSelection() {
+            const selectedMethod = document.querySelector('input[name="paymentMethod"]:checked');
+            const promptHint = document.getElementById('paymentPromptHint');
+
+            methodCards.forEach(card => {
+                const radio = card.querySelector('input[type="radio"]');
+                const dotOuter = card.querySelector('.method-dot');
+                const dotInner = dotOuter.querySelector('span');
+                if (radio.checked) {
+                    card.classList.remove('border-white/10');
+                    card.classList.add('border-sky-400', 'bg-[#0F244A]');
+                    dotOuter.classList.remove('border-slate-500');
+                    dotOuter.classList.add('border-sky-400');
+                    dotInner.classList.remove('hidden');
+                } else {
+                    card.classList.add('border-white/10');
+                    card.classList.remove('border-sky-400', 'bg-[#0F244A]');
+                    dotOuter.classList.add('border-slate-500');
+                    dotOuter.classList.remove('border-sky-400');
+                    dotInner.classList.add('hidden');
+                }
+            });
+
+            if (!selectedMethod) {
+                document.getElementById('summaryMethod').textContent = 'Select a payment option';
+                qrPanel.classList.add('hidden');
+                cardPanel.classList.add('hidden');
+                if (promptHint) promptHint.classList.remove('hidden');
+                return;
+            }
+
+            if (promptHint) promptHint.classList.add('hidden');
+            const val = selectedMethod.value;
+            document.getElementById('summaryMethod').textContent = val;
+
+            if (val === 'Credit / Debit Card') {
+                qrPanel.classList.add('hidden');
+                cardPanel.classList.remove('hidden');
+            } else {
+                cardPanel.classList.add('hidden');
+                qrPanel.classList.remove('hidden');
+                document.getElementById('activeChannelTitle').textContent = `Pay via ${val}`;
+            }
+        }
+
+        methodRadios.forEach(r => r.addEventListener('change', updateMethodSelection));
+
+        document.getElementById('cardNumber').addEventListener('input', e => {
+            let v = e.target.value.replace(/\D/g, '').substring(0, 16);
+            e.target.value = v.replace(/(.{4})/g, '$1 ').trim();
+        });
+        document.getElementById('cardExpiry').addEventListener('input', e => {
+            let v = e.target.value.replace(/\D/g, '').substring(0, 4);
+            e.target.value = v.length >= 3 ? v.substring(0, 2) + '/' + v.substring(2) : v;
+        });
+        document.getElementById('cardCvv').addEventListener('input', e => {
+            e.target.value = e.target.value.replace(/\D/g, '').substring(0, 4);
+        });
+
+        function toggleCsr(force) {
+            const menu = document.getElementById('csrChatMenu');
+            if (typeof force === 'boolean') {
+                menu.classList.toggle('hidden', !force);
+            } else {
+                menu.classList.toggle('hidden');
+            }
+        }
+
+        function downloadQrImage() {
+            const img = document.getElementById('instapayQrImg');
+            if (!img) return;
+            const a = document.createElement('a');
+            a.href = img.src;
+            a.download = 'Veo31_InstaPay_QR.jpg';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+        }
+
+        function showError(msg) {
+            errorAlertMessage.textContent = msg;
+            errorAlert.classList.remove('hidden');
+            errorAlert.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function hideError() {
+            errorAlert.classList.add('hidden');
+        }
+
+        function maskCardNumber(cardNum) {
+            const digits = cardNum.replace(/\D/g, '');
+            if (digits.length < 4) return '••••';
+            return '•••• •••• •••• ' + digits.slice(-4);
+        }
+
+        function buildReceiptText(data) {
+            const lines = [
+                '========================================',
+                '     VEO 3.1 APP CREDITS RECEIPT',
+                '========================================',
+                `Reference ID : ${data.refId}`,
+                `Date/Time    : ${data.timestamp}`,
+                `AI App       : ${data.appName}`,
+                `App Email    : ${data.appEmail}`,
+                `Creator      : ${data.name}`,
+                `Mobile       : ${data.mobile}`,
+                `Package      : ${data.planLabel}`,
+                `Credits      : ${data.credits}`,
+                `Channel      : ${data.method}`
+            ];
+
+            if (data.isCard) {
+                lines.push(`Cardholder   : ${data.cardHolder}`);
+                lines.push(`Card         : ${data.maskedCard}`);
+                lines.push(`Expiry       : ${data.cardExpiry}`);
+            }
+
+            lines.push(`Amount Due   : ${data.priceFormatted}`);
+            lines.push('========================================');
+            return lines.join('\n');
+        }
+
+        function downloadReceipt() {
+            if (!latestReceiptData) return;
+            const receiptContent = buildReceiptText(latestReceiptData);
+            const blob = new Blob([receiptContent], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `Veo31_${latestReceiptData.appName.replace(/\s+/g, '')}_${latestReceiptData.refId}.txt`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        function sendReceiptToCsr() {
+            if (!latestReceiptData) return;
+            const receiptSummary = buildReceiptText(latestReceiptData);
+            const csrBaseUrl = document.getElementById('floatingCsrChatLink').href;
+            const separator = csrBaseUrl.includes('?') ? '&' : '?';
+            const redirectUrl = `${csrBaseUrl}${separator}receipt=${encodeURIComponent(receiptSummary)}`;
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(receiptSummary).catch(() => {});
+            }
+
+            window.location.href = redirectUrl;
+        }
+
+        document.getElementById('veoOrderForm').addEventListener('submit', e => {
+            e.preventDefault();
+            hideError();
+
+            if (selectedAppId === 'other' && !customAppNameInput.value.trim()) {
+                return showError('Please specify the name of your Other AI App.');
+            }
+
+            const appName = getSelectedAppName();
+            const appEmail = document.getElementById('appAccountEmail').value.trim();
+            const name = document.getElementById('subscriberName').value.trim();
+            const mobile = document.getElementById('subscriberMobile').value.trim();
+            const method = document.querySelector('input[name="paymentMethod"]:checked');
+            const pkg = getActivePackageDetails();
+
+            if (!method) return showError('Please select a Payment Method option first.');
+
+            if (!appEmail || !appEmail.includes('@')) {
+                return showError(`Please enter a valid ${appName} App email so your credits can be assigned.`);
+            }
+            if (!name) return showError('Please enter your Full Name or Creator Tag.');
+            if (!mobile) return showError('Please enter your Mobile Number.');
+
+            let cardHolder = '';
+            let maskedCard = '';
+            let cardExpiry = '';
+            const isCard = method.value === 'Credit / Debit Card';
+
+            if (isCard) {
+                cardHolder = document.getElementById('cardHolder').value.trim();
+                const cardNumber = document.getElementById('cardNumber').value.trim();
+                const rawCardNum = cardNumber.replace(/\s+/g, '');
+                cardExpiry = document.getElementById('cardExpiry').value.trim();
+                const cardCvv = document.getElementById('cardCvv').value.trim();
+                if (!cardHolder || rawCardNum.length < 13 || !/^(0[1-9]|1[0-2])\/\d{2}$/.test(cardExpiry) || cardCvv.length < 3) {
+                    return showError('Please complete all valid Credit/Debit Card fields.');
+                }
+                maskedCard = maskCardNumber(rawCardNum);
+            }
+
+            const refId = 'VEO-' + Math.floor(100000 + Math.random() * 900000);
+            const priceFormatted = formatPHP(pkg.price);
+            const planLabel = `${pkg.duration} (${pkg.tier})`;
+
+            latestReceiptData = {
+                refId,
+                timestamp: new Date().toLocaleString(),
+                appName,
+                appEmail,
+                name,
+                mobile,
+                planLabel,
+                credits: pkg.credits,
+                method: method.value,
+                isCard,
+                cardHolder,
+                maskedCard,
+                cardExpiry,
+                priceFormatted
+            };
+
+            document.getElementById('processingPopupTitle').textContent = 'Payment processing wait for a while.';
+            document.getElementById('modalRef').textContent = refId;
+            document.getElementById('modalApp').textContent = appName;
+            document.getElementById('modalAppEmail').textContent = appEmail;
+            document.getElementById('modalName').textContent = name;
+            document.getElementById('modalMobile').textContent = mobile;
+            document.getElementById('modalPlan').textContent = planLabel;
+            document.getElementById('modalCredits').textContent = pkg.credits;
+            document.getElementById('modalMethod').textContent = method.value;
+            document.getElementById('modalAmount').textContent = priceFormatted;
+
+            const holderRow = document.getElementById('modalCardHolderRow');
+            const numberRow = document.getElementById('modalCardNumberRow');
+            const expiryRow = document.getElementById('modalCardExpiryRow');
+
+            if (isCard) {
+                document.getElementById('modalCardHolder').textContent = cardHolder;
+                document.getElementById('modalCardNumber').textContent = maskedCard;
+                document.getElementById('modalCardExpiry').textContent = cardExpiry;
+                holderRow.classList.remove('hidden');
+                holderRow.classList.add('flex');
+                numberRow.classList.remove('hidden');
+                numberRow.classList.add('flex');
+                expiryRow.classList.remove('hidden');
+                expiryRow.classList.add('flex');
+            } else {
+                holderRow.classList.add('hidden');
+                holderRow.classList.remove('flex');
+                numberRow.classList.add('hidden');
+                numberRow.classList.remove('flex');
+                expiryRow.classList.add('hidden');
+                expiryRow.classList.remove('flex');
+            }
+
+            document.getElementById('cardNumber').value = '';
+            document.getElementById('cardCvv').value = '';
+
+            const modal = document.getElementById('confirmationModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        });
+
+        function closeModal() {
+            const modal = document.getElementById('confirmationModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        renderAiApps();
+        updateTierSelection();
+        updateMethodSelection();
+    </script>
+</body>
+</html>
